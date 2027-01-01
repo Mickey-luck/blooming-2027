@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My 2027 Time Capsule</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="clover-mark">☘</div>
+          <div class="brand-year">2027</div>
+          <p>FAITH · GROWTH · DREAMS</p>
+          <span class="brand-divider">✦</span>
+        </div>
+
+        <nav class="nav-menu" aria-label="Main navigation">
+          <button class="nav-link active" data-page="home">
+            <span>⌂</span> Home
+          </button>
+          <button class="nav-link" data-page="prayers">
+            <span>♧</span> My Prayers
+          </button>
+          <button class="nav-link" data-page="wishes">
+            <span>☆</span> My Wishes
+          </button>
+          <button class="nav-link" data-page="goals">
+            <span>♜</span> My Goals
+          </button>
+          <button class="nav-link" data-page="journal">
+            <span>▤</span> Growth Journal
+          </button>
+          <button class="nav-link" data-page="future">
+            <span>✉</span> My Future Self
+          </button>
+          <button class="nav-link" data-page="revelation">
+            <span>✧</span> The Revelation
+          </button>
+        </nav>
+
+        <div class="sidebar-verse">
+          <p>With God,<br />all things are possible.</p>
+          <small>— Matthew 19:26 ♡</small>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="topbar">
+          <span class="petal petal-top">✿</span>
+          <button
+            class="private-pill"
+            id="auth-open"
+            title="Sign in to your private space"
+          >
+            <span>♙</span> <span id="auth-label">Sign in / Sign up</span>
+            <span>⌄</span>
+          </button>
+        </div>
+
+        <section id="home-page" class="page active-page">
+          <header class="hero">
+            <div class="hero-clover">☘</div>
+            <p class="eyebrow">A LITTLE SPACE TO DREAM</p>
+            <h1>My 2027 Time Capsule</h1>
+            <h2>A year of faith, growth, and becoming...</h2>
+            <p class="hero-copy">
+              A place to write my prayers, chase my dreams,<br />and document my
+              journey.
+            </p>
+            <div class="heart-rule"><span></span>♥<span></span></div>
+          </header>
+
+          <section class="countdown-card" aria-live="polite">
+            <div class="hourglass">⌛</div>
+            <div>
+              <p>Time until your capsule opens:</p>
+              <div class="countdown" id="countdown">Loading countdown…</div>
+              <small>Unlocks on 31 December 2027 ♡</small>
+            </div>
+            <div class="countdown-flower">✿</div>
+          </section>
+
+          <section class="capsule-grid">
+            <article class="capsule-card">
+              <div class="card-icon pink">♧</div>
+              <h3>My Prayers</h3>
+              <p>Pour out your heart to God.</p>
+              <button class="lock-button" data-page="prayers">
+                ♙ <span id="prayers-lock">Locked until 2027</span>
+              </button>
+            </article>
+            <article class="capsule-card">
+              <div class="card-icon gold">☆</div>
+              <h3>My Wishes</h3>
+              <p>Dream big. List it all.</p>
+              <button class="lock-button" data-page="wishes">
+                ♙ <span id="wishes-lock">Locked until 2027</span>
+              </button>
+            </article>
+            <article class="capsule-card">
+              <div class="card-icon sage">♜</div>
+              <h3>My Goals</h3>
+              <p>Plan your growth.</p>
+              <button class="lock-button" data-page="goals">
+                ♙ <span id="goals-lock">Locked until 2027</span>
+              </button>
+            </article>
+            <article class="capsule-card">
+              <div class="card-icon lavender">✉</div>
+              <h3>My Future Self</h3>
+              <p>A letter from you, to you.</p>
+              <button class="lock-button" data-page="future">
+                ♙ <span id="future-lock">Locked until 2027</span>
+              </button>
+            </article>
+          </section>
+
+          <section class="lower-grid">
+            <article class="journal-preview">
+              <div class="preview-heading">
+                <span class="sprout">♧</span>
+                <div>
+                  <h3>Growth Journal</h3>
+                  <p>
+                    Reflect, be grateful, and track your progress throughout
+                    2027.
+                  </p>
+                </div>
+              </div>
+              <button class="journal-cta" data-page="journal">
+                ✎ Add a Journal Entry
+              </button>
+            </article>
+            <article class="journey-card">
+              <div class="journey-heading">
+                <span>✧</span>
+                <h3>Your 2027 Journey</h3>
+              </div>
+              <p>
+                A year of answered prayers, new chapters,<br />and beautiful
+                growth.
+              </p>
+              <div class="journey-track">
+                <div class="journey-step">
+                  <i>♧</i><small>Set Your<br />Intentions</small>
+                </div>
+                <div class="journey-line"></div>
+                <div class="journey-step">
+                  <i>♥</i><small>Grow &<br />Reflect</small>
+                </div>
+                <div class="journey-line"></div>
+                <div class="journey-step">
+                  <i>☆</i><small>Unlock Your<br />Time Capsule</small>
+                </div>
+              </div>
+            </article>
+          </section>
+          <footer class="footer-note">
+            Until then... keep going. You're doing better than you think. ♡
+          </footer>
+        </section>
+
+        <section id="prayers-page" class="page">
+          <div class="section-header">
+            <p class="eyebrow">SEALED WITH FAITH</p>
+            <h1>My Prayers ♧</h1>
+            <p>Your words are held here until the capsule opens.</p>
+          </div>
+          <div class="locked-panel" id="prayers-panel">
+            <span class="big-lock">🔒</span>
+            <h2>Your prayers are sealed</h2>
+            <p>They will be revealed on 31 December 2027.</p>
+            <p class="soft-note">
+              You can create your sealed entry now. It will remain hidden from
+              this page until unlock day.
+            </p>
+            <textarea
+              id="prayers-entry"
+              placeholder="Dear God, this year I pray for…"
+            ></textarea
+            ><button class="save-button" data-save="prayers">
+              Seal my prayers ♡
+            </button>
+            <p class="save-status" id="prayers-status"></p>
+          </div>
+        </section>
+
+        <section id="wishes-page" class="page">
+          <div class="section-header">
+            <p class="eyebrow">DREAM WITHOUT LIMITS</p>
+            <h1>My Wishes ☆</h1>
+            <p>Every little hope deserves a place.</p>
+          </div>
+          <div class="locked-panel" id="wishes-panel">
+            <span class="big-lock">🔒</span>
+            <h2>Your wishes are sealed</h2>
+            <p>They will be revealed on 31 December 2027.</p>
+            <textarea
+              id="wishes-entry"
+              placeholder="In 2027, I hope to…"
+            ></textarea
+            ><button class="save-button" data-save="wishes">
+              Seal my wishes ♡
+            </button>
+            <p class="save-status" id="wishes-status"></p>
+          </div>
+        </section>
+
+        <section id="goals-page" class="page">
+          <div class="section-header">
+            <p class="eyebrow">ROOTED IN INTENTION</p>
+            <h1>My Goals ♜</h1>
+            <p>Plant the seeds for the person you are becoming.</p>
+          </div>
+          <div class="locked-panel" id="goals-panel">
+            <span class="big-lock">🔒</span>
+            <h2>Your goals are sealed</h2>
+            <p>They will be revealed on 31 December 2027.</p>
+            <textarea
+              id="goals-entry"
+              placeholder="This year, I want to grow by…"
+            ></textarea
+            ><button class="save-button" data-save="goals">
+              Seal my goals ♡
+            </button>
+            <p class="save-status" id="goals-status"></p>
+          </div>
+        </section>
+
+        <section id="future-page" class="page">
+          <div class="section-header">
+            <p class="eyebrow">A LETTER THROUGH TIME</p>
+            <h1>My Future Self ✉</h1>
+            <p>Leave a little note for the person you'll be.</p>
+          </div>
+          <div class="locked-panel" id="future-panel">
+            <span class="big-lock">🔒</span>
+            <h2>Your letter is sealed</h2>
+            <p>It will be revealed on 31 December 2027.</p>
+            <textarea id="future-entry" placeholder="Dear future me…"></textarea
+            ><button class="save-button" data-save="future">
+              Seal my letter ♡
+            </button>
+            <p class="save-status" id="future-status"></p>
+          </div>
+        </section>
+
+        <section id="journal-page" class="page">
+          <div class="section-header">
+            <p class="eyebrow">EVERY LITTLE THING COUNTS</p>
+            <h1>Growth Journal 🌱</h1>
+            <p>
+              Your prayers and intentions stay sealed; your growth can be
+              recorded all year.
+            </p>
+          </div>
+          <div class="journal-form">
+            <label for="journal-date">Date</label
+            ><input type="date" id="journal-date" />
+            <label for="journal-type">Entry type</label
+            ><select id="journal-type">
+              <option>Accomplishment</option>
+              <option>Gratitude</option>
+              <option>Answered prayer</option>
+              <option>Lesson learned</option>
+              <option>Monthly reflection</option>
+            </select>
+            <label for="journal-text">Your reflection</label
+            ><textarea
+              id="journal-text"
+              placeholder="Today, I’m grateful for…"
+            ></textarea>
+            <button class="save-button" id="add-journal">
+              Add to my journal ✿
+            </button>
+          </div>
+          <div id="journal-entries" class="journal-entries"></div>
+        </section>
+
+        <section id="revelation-page" class="page">
+          <div class="section-header">
+            <p class="eyebrow">THE MOMENT YOU'VE BEEN WAITING FOR</p>
+            <h1>The Revelation ✨</h1>
+            <p>Your year, your growth, and the words you left for yourself.</p>
+          </div>
+          <div class="revelation-panel" id="revelation-content">
+            <span class="big-lock">🔒</span>
+            <h2>Your time capsule is still sleeping</h2>
+            <p>
+              Come back on 31 December 2027 to read your sealed prayers, wishes,
+              goals, and letter.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog class="auth-dialog" id="auth-dialog">
+      <form method="dialog" class="dialog-close-row">
+        <button class="dialog-close" aria-label="Close">×</button>
+      </form>
+      <div class="auth-content">
+        <p class="eyebrow">YOUR PRIVATE GARDEN</p>
+        <h2 id="auth-title">Welcome back ♡</h2>
+        <p id="auth-description">
+          Sign in to access your personal time capsule.
+        </p>
+        <form id="auth-form">
+          <label for="auth-email">Email address</label>
+          <input
+            id="auth-email"
+            type="email"
+            autocomplete="email"
+            required
+            placeholder="you@example.com"
+          />
+          <label for="auth-password">Password</label>
+          <input
+            id="auth-password"
+            type="password"
+            autocomplete="current-password"
+            minlength="8"
+            required
+            placeholder="At least 8 characters"
+          />
+          <button
+            class="save-button auth-submit"
+            type="submit"
+            id="auth-submit"
+          >
+            Sign in
+          </button>
+        </form>
+        <button class="auth-switch" id="auth-switch" type="button">
+          New here? Create an account
+        </button>
+        <p id="auth-message" class="save-status" role="status"></p>
+      </div>
+    </dialog>
+
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
